@@ -16,17 +16,20 @@ GitForge is a multi-tenant Git hosting platform built for teams that work with b
 - **Web UI** (Next.js) for browsing repos, managing PRs, and administration
 - **Desktop client** (Electron) for local asset caching and selective sync
 
+## Open Source Assets
+
+- **Typescript SDK** https://github.com/Nu11ified/gitforge-ts-sdk
+- **Python SDK** https://github.com/Nu11ified/gitforge-py-sdk
+- **Go SDK** https://github.com/Nu11ified/gitforge-go-sdk
+- **Gitforge CLI** https://github.com/Nu11ified/gitforge-cli
+
 ## Architecture
 
 - **Backend**: Bun HTTP server
 - **Storage**: Cloudflare R2 (git objects and LFS objects)
 - **Database**: PostgreSQL (refs, metadata, policies, audit log)
 - **Cache**: Redis
-- **Auth**: BetterAuth with session tokens and personal access tokens
 - **Web**: Next.js with Tailwind CSS
-- **Desktop**: Electron with content-addressed local cache
-
-Git objects use SHA-256 throughout. Servers hold no local state. All git objects and assets live in R2.
 
 ## Installation
 
